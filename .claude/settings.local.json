@@ -3,7 +3,12 @@
     "allow": [
       "WebFetch(domain:raw.githubusercontent.com)",
       "Bash(python3 -m http.server 8777)",
-      "Bash(pkill -f \"http.server 8777\")"
+      "Bash(pkill -f \"http.server 8777\")",
+      "Read(//Users/valasmac/.claude/skills/ui-ux-pro-max/**)",
+      "Bash(python3 scripts/search.py \"PMP exam prep course landing page glassmorphism liquid glass dark bold Persian RTL education\" --design-system -p \"Fanavaran PMP\")",
+      "Bash(python3 scripts/search.py \"glassmorphism dark mode depth\" --domain style -n 3)",
+      "Bash(python3 scripts/search.py \"hero social-proof pricing testimonial faq\" --domain landing -n 3)",
+      "Bash(awk '{print $5, $9}')"
     ]
   }
 }
