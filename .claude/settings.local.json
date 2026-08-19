@@ -8,7 +8,9 @@
       "Bash(python3 scripts/search.py \"PMP exam prep course landing page glassmorphism liquid glass dark bold Persian RTL education\" --design-system -p \"Fanavaran PMP\")",
       "Bash(python3 scripts/search.py \"glassmorphism dark mode depth\" --domain style -n 3)",
       "Bash(python3 scripts/search.py \"hero social-proof pricing testimonial faq\" --domain landing -n 3)",
-      "Bash(awk '{print $5, $9}')"
+      "Bash(awk '{print $5, $9}')",
+      "Bash(node /Users/valasmac/.claude/skills/impeccable/scripts/context.mjs --target pmp-landing.html)",
+      "Bash(node /Users/valasmac/.claude/skills/impeccable/scripts/detect.mjs --json pmp-landing.html)"
     ]
   }
 }
