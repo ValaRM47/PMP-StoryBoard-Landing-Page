@@ -10,7 +10,15 @@
       "Bash(python3 scripts/search.py \"hero social-proof pricing testimonial faq\" --domain landing -n 3)",
       "Bash(awk '{print $5, $9}')",
       "Bash(node /Users/valasmac/.claude/skills/impeccable/scripts/context.mjs --target pmp-landing.html)",
-      "Bash(node /Users/valasmac/.claude/skills/impeccable/scripts/detect.mjs --json pmp-landing.html)"
+      "Bash(node /Users/valasmac/.claude/skills/impeccable/scripts/detect.mjs --json pmp-landing.html)",
+      "Bash(python3 -m http.server 8778)",
+      "Bash(pkill -f \"http.server 8778\")",
+      "Bash(npx skillfish *)",
+      "Bash(curl -s \"https://api.github.com/users/claudiodearaujo/repos?per_page=100\")",
+      "Bash(curl -s -o /dev/null -w \"%{http_code}\\\\n\" \"https://api.github.com/users/claudiodearaujo\")",
+      "Bash(curl -s \"https://api.github.com/users/claudiodearaujo\")",
+      "Bash(curl -s \"https://api.github.com/search/repositories?q=narra%C3%A7%C3%A3o+livro\")",
+      "Bash(curl -s \"https://api.github.com/users/claudiodearaujo/repos?per_page=100&sort=updated\")"
     ]
   }
 }
